@@ -1,0 +1,67 @@
+body {
+  width: 95%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Inter", sans-serif;
+  max-width: 0 10px;
+}
+
+.card {
+  position: relative;
+  width: 400px;
+  height: 500px;
+  background: url("../images/odeydev.jpeg") center / cover no-repeat;
+  text-align: center;
+  border-radius: 20px;
+  color: white;
+}
+
+.img {
+  margin-top: 20px;
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  opacity: 1;
+  transition: 0.3s ease;
+  visibility: visible;
+}
+
+.overlay.inactive {
+  background: none;
+  backdrop-filter: none;
+}
+
+.overlay h2 {
+  font-size: 26px;
+  margin-top: 350px;
+}
+
+.overlay button {
+  padding: 10px 15px;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  background: #f59f00;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 1px;
+  outline: none;
+  border-radius: 10px;
+  transition: 0.3s ease;
+
+  &:hover {
+    background-color: #e67700;
+    cursor: pointer;
+    transform: translateY(-3px);
+  }
+}
