@@ -49,19 +49,23 @@ body {
 
 .overlay button {
   padding: 10px 15px;
-  border: 2px solid rgba(255, 255, 255, 0.6);
+  border: 2px solid rgba(255, 255, 255, 0.3);
   background: #f03e3e;
   color: white;
   font-weight: 600;
   font-size: 15px;
   letter-spacing: 1px;
   outline: none;
-  border-radius: 10px;
+  border-radius: 8px;
   transition: 0.3s ease;
 
   &:hover {
     background-color: #c92a2a;
     cursor: pointer;
     transform: translateY(-3px);
+  }
+
+  @media (max-width: 547px) {
+    cursor: default;
   }
 }
