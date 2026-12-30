@@ -50,7 +50,7 @@ body {
 .overlay button {
   padding: 10px 15px;
   border: 2px solid rgba(255, 255, 255, 0.6);
-  background: #f59f00;
+  background: #f03e3e;
   color: white;
   font-weight: 600;
   font-size: 15px;
@@ -60,7 +60,7 @@ body {
   transition: 0.3s ease;
 
   &:hover {
-    background-color: #e67700;
+    background-color: #c92a2a;
     cursor: pointer;
     transform: translateY(-3px);
   }
