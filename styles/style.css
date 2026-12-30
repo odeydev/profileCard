@@ -50,7 +50,7 @@ body {
 .overlay button {
   padding: 10px 15px;
   border: 2px solid rgba(255, 255, 255, 0.3);
-  background: #f03e3e;
+  background: #37b24d;
   color: white;
   font-weight: 600;
   font-size: 15px;
@@ -60,12 +60,20 @@ body {
   transition: 0.3s ease;
 
   &:hover {
-    background-color: #c92a2a;
+    background-color: #2b8a3e;
     cursor: pointer;
     transform: translateY(-3px);
   }
 
   @media (max-width: 547px) {
     cursor: default;
+  }
+}
+
+.overlay button.active {
+  background-color: #f03e3e;
+
+  &:hover {
+    background-color: #c92a2a;
   }
 }
